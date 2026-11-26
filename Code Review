@@ -1,0 +1,22 @@
+#Code Review#
+
+A Jira story for backend code review should define the technical requirements, security standards, and performance benchmarks to ensure high-quality, maintainable code.
+1. User Story Format
+	• Summary: Perform code review for [Feature/Module Name] backend implementation.
+	• Story Template: As a [Lead/Senior Developer], I want to [review the backend pull request] so that [the code meets architectural standards, is bug-free, and is secure]. 
+2. Technical Acceptance Criteria
+For an effective backend review, include specific technical checklists: 
+	• Functionality: Verify code matches the original Jira issue requirements and correctly handles intended business logic.
+	• Security: Check for common vulnerabilities (e.g., SQL injection, improper authentication) and ensure sensitive data is handled securely.
+	• Performance: Evaluate database query efficiency, API response times, and resource management (e.g., connection pooling).
+	• Error Handling: Confirm proper logging, exception handling, and descriptive error responses for API consumers.
+	• Tests: Ensure unit and integration tests are present, cover edge cases, and pass successfully. 
+3. Workflow & Automation
+	• Transition Rules: Use Jira Automation to move tickets to a "Code Review" status once a pull request is opened.
+	• Development Panel: Use the Jira Development Panel to aggregate pull requests, branches, and build results directly within the story.
+	• Auto-Assignment: Configure round-robin automation to assign reviews to specific developer groups (e.g., Backend Group A). 
+4. Definition of Done (DoD)
+	• All review comments have been addressed or resolved.
+	• The pull request has at least one (or two) approved reviews.
+	• CI/CD pipelines have passed without failures.
+	• Documentation (Swagger/OpenAPI or Confluence) is updated to reflect backend changes.
