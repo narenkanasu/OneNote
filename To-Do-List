@@ -1,0 +1,317 @@
+NeoIP To Do List
+
+Wednesday, March 11, 2026
+3:44 PM
+
+March 2026  - To Do List
+
+	1. Mandatory Mphasis.Ai CI / CD Training Videos: Invite sent for Thursday, March 12, 2026 @ 10:00 AM 
+	2. NeoIP Architecture Workflow Discussion:  Scheduled discussion on March 12, 2026.
+	3. Claude Access Request: To email Preethi and Patrick on Claude Opus 4.5 access to the NeoIP Team Members.
+	4. Goal Planned Versus Achieved: To check with team on March 13, 2026, about the Goal Achieved Vs Goal Planning for sprints spillover
+	Identify Planning Estimate Versus Spillover Reasons / Impediments / Blockers (Jan > Feb > March (migrated to next sprints).
+	5. NeoIP Team Goals and Discussions
+		a. To discuss with team on importance of time and allotment of issues.
+	6. Mphasis.AI 2026 Sprint Schedule: Sprint Schedule Details.xlsx
+	7. NeoIP Team Leave Tracker: NeoIP 2026 Leaves Tracker
+	8. NeoIP Aha Board Versus Jira Board Comparison: ..\NeoIP-Project-Management\Aha-Jira-Project-Details-NeoIP-NeoOps.xlsx
+	9. NeoIP Roadmap and Plan 2026: C:\_Mphasis.AI-Projects\NeoIP-NeoOps\NeoIP-Project-Management\NeoIP-Project-Plan 2026
+	10. Aha and Jira Board Update Discussion: To schedule a call with Pallab and Manju.
+	11. New Resource Tasks and Allocation and Tracking
+		a. Anumeha 
+			i. Training Tracker Details: Anumeha Training Tracker
+			ii. Scrum: Planning to introduce to Team and start tasks in Jira from March 16, 2026.
+			iii. Reverse KT: Ask Anumeha to schedule a Reverse KT to understand by March 20, 2026.
+		b. Meenal Agarwal
+			i. Training Tracker Details: Meenal-Agarwal-Training-Tracker
+			ii. Scrum: Planning to introduce to Team and start tasks in Jira from March 31, 2026.
+			iii. Relocation Bonus: 
+				1) Checked with Divyalakshmi (March 10, 2026).
+				2) Divya routed to Namitha Manjunath MphaSis.AI HR BP
+				3) Namitha asked Meenal to go through Relocation Bonus on March 10, 2026, and then raise the reimbursement.
+				4) Approved Meenal's Relocation Bonus on March 16, 2026, after letting Vijay Attal about the HR discussion had with the candidate.
+	12. To discuss on raising Internet Bill Expense on March 17, 2026.
+
+NeoIP Team and Project Management Activities
+Sl. No.	Activity	Resource	Schedule 	Details	Status
+1	DSM	Naren	30 minutes	Daily Morning  Call 	 
+2	Frontend	Pallab	1 Hour	Schedule a nightly call alternate days for one hour: Pallab+ Mayank, Girish, Meenal, Charan	 
+3	Backend	Pallab	1 Hour	Schedule an evening call alternate days for one hour: Pallab+ Himanshu, Anumeha	 
+4	Leads Weekly call 	Leads	1 Hour	Once every week (Manju, Himanshu, Pallab, Naren, and Mayank) 30 Minutes 	 
+				 Utilization Review, Challenges, and Regular Updates (Jira, Crux, and so on)
+5	Impediments 	Patrick	1 Hour	Schedule a call with Patrick and Manju for any team clarifications	 
+6	Pallab	Pallab	4 Hours	Mentoring Backend (2 Hours) + Frontend (2 Hours)	 
+7	Naren	Naren	4 Hours 	DSM + Meeting Activities Per Day	 
+
+Scrum Events (Core Ceremonies)
+	• Sprint Planning: (timeboxed) Initiates the sprint, defining the Sprint Goal and the work to be accomplished (Sprint Backlog) based on priority and team capacity. 
+	Typically, it is timeboxed to 8 hours for a 1-month sprint.
+	• Daily Scrum (Stand-up): A 15-minute daily meeting for developers to inspect progress toward the Sprint Goal and adapt the backlog as necessary.
+	• Sprint Review: Held at the end of the sprint to showcase completed work (Increment) to stakeholders, gather feedback, and adapt the Product Backlog.
+	Timeboxed to 4 hours for a 1-month sprint.
+	• Sprint Retrospective: The final event, where the team reflects on the past sprint to identify process improvements, focusing on people, relationships, and tools. 
+	Timeboxed to 3 hours for a 1-month sprint.
+	• Backlog Refinement (Bonus/Optional): Often considered a 5th, unofficial event, where the team reviews and updates future backlog items to ensure they are ready for upcoming sprints. 
+
+Common Timeframes (2-Week Sprint) 
+	• Sprint Planning: ~4 hours
+	• Sprint Daily Scrum: 15 minutes
+	• Sprint Review: ~2 hours
+	• Sprint Retrospective: ~90 minutes
+
+Spike 1.8 (March 16, 2026, through March 31, 2026) Details
+	1. Discuss on planning Monthly Demo for the combined March 2026 Sprints (Spike 1.7 & 1.8). - March 27, 2026
+	2. Resource Planned Leaves for the next sprint (spike 1.8). – Girish and Naren OH – March 19, 2026
+	3. Sprint Retrospective Link: sprint_retrospective_neoip.xlsx
+
+Monthly Sprint Tasks (Aha and Jira Board)
+	1. Update Aha Board.
+	2. Update Jira Board and Metrics.
+	3. Update Release Notes.
+	4. Assign NeoIP User Stories and Tasks.
+	
+MoSCoW Model
+Category	Meaning	How to interpret	Comments
+M – Must have	Non‑negotiable	Without this, the release fails or is non‑compliant  	UX
+S – Should have	High priority	Important, but workaround exists	
+C – Could have	Nice to have	Adds value, lowest impact if deferred	
+W – Won’t have (this time)	Out of scope	Explicitly not planned in this release	
+
+RICE Model
+	• Reach
+	• Impact
+	• Confidence
+	• Effort
+
+
+Haleem Board Meeting Requirements
+
+1. Product Vision Doc Updated - Add link in the slide where we have Roadmap per product with the following in focus:
+	a. Competitive Analysis
+	b. Pricing Potential Modules
+	c. Show 24.25.26 Progress
+2. In the Individual Product Page - Add total number of clients (Paid and POC)
+3. Aha - Gantt Chart Complete
+4. Aha - Evaluation Criteria for last 3, Current, and Next 2 months.
+5. Monthly Report Link: Created by Rajesh, shared on Teams.
+6. Jira Links for Jira Reports: To be shared with Haleem
+7. Ontosphere: Product-Vision Update (Paramesh for now)
+
+
+
+
+    
+
+NeoIP
+	1. Aha - Gantt complete Neo-IP 
+	2. Aha - Evaluation criteria for last 3 , current and next 2 months
+	3. AHa- Moscow
+
+NeoIP Repos (Update and discuss with team)
+
+Delete Empty Repos and Check for Groups and Wiki pages
+
+	1. To rename NeoIP Repo name to "NeoIP Foundation" (https://gitlab.com/mphasis.ai/development/neoip-demo)
+	2. Description: To add a short description
+	3. README.md: To customize README.md as per project: Follow structure to create and/or update ReadMe.md (key with an example https://example.com sks-..)
+	See "https://gitlab.com/mphasis.ai/development/doxpro-ai/backend/doxpro_aone_backend" for reference.	
+	4. Branch Code : Main Branch with Sub Branches (See Doxpro Ai for reference) - Not Applicable for our projects.
+
+The following Repos needs to be checked
+	1. AIP
+	2. AI Ops
+	3. NeoRigal
+	4. Orko
+	5. NeoIP (NeoIP Foundation)
+
+
+MOM - March 25, 2026
+	1. To discuss in DSM with team on the GitLab Standards 
+	2. To check team's leaves for the month of March 2026
+	3. To discuss in Friday's DSM
+
+
+
+
+
+
+
+
+
+
+
+
+April 2026 Sprints User Stories and Subtasks
+
+Planned Spike 1.9 User Stories and Subtasks (new user stories)
+Sl. No.	User Stories	Resource	Aha Board	Status
+1	NeoRigal Backend Model Update	Girish		
+2	NeoRigal Frontend Feature Testing  	Girish, Mayank		
+3	NeoRigal GKE Migration	Girish, Charan, and DevOps		
+4	KAgent Integration with GKE Environment	Girish, Charan, and DevOps		
+5	KAgent UI (npm local dev setup)	Meenal		
+6	Orchestrator Quality Testing with Multiple Neo Repos	Himanshu, Charan, and Anumeha	MAIPWS-156 	
+			MAIPWS-159
+Spike 1.8 Spillover Subtasks 				
+7	GCP Project Migration to NeoRigal			On Going subtasks from 1.8
+				https://mphasis-ai.atlassian.net/browse/FA116045-701 
+8	Cloud & LLM Inventory Management Framework			On Going subtasks from 1.8
+
+Planned Spike 2.0 User Stories and Subtasks 
+Sl. No.	User Stories	Resource	Aha Board	Status
+1	Orchestrator Hardening for Production Scenarios	Himanshu, Anumeha, and Charan	MAIPWS-158	
+1.2	Use Vector Database Indexing to query the repo state	Himanshu, Anumeha, and Charan	MAIPWS-160	
+2	Infrastructure as a Code (IaC) for NeoIP	Girish, Pallab, and DevOps		
+3	Use AI proxy (LiteLLM) for all model usage	Girish and Pallab	MAIPWS-157	
+			MAIPWS-158
+4	Keycloak Integration 	Anumeha		
+5	Explore Microsoft Stitch 	Mayank		Develop UI/UX Screens (Figma)
+
+NeoSaBa Login Details
+URL: NeoSaBa
+Email: narendra.gummaiah@mphasis.com
+Password: NG@saba
+
+NeoIP Spike 1.8 Demo Feedback
+Key Takeaways from today's Demo:
+	1. To build Canary Pipeline (Deterministic and Non-Deterministic Approach).
+	2. To set up Keycloak Login 
+	3. UI/UX - To check/explore Microsoft Stitch Tool
+	4. AI Agent for AIOps
+
+April 8, 2026 - Patrick (Ideation on NeoIP)
+
+Today's agenda:
+
+	1. Quick demo with claude, ai-proxy, gitlab-mcp
+	2. Discussion on open standard approach
+
+
+April 2026 Sprints Demo Goals List - April 15, 2026 & April 28, 2026 (Target Dates)
+
+April 2026 Demo Goals (TBD)	Resource	Comments
+Compare Git Published to Prod Wikis 	Charan and Girish	Due Date: April 15, 2026
+        - Compare Human Documentation Generated Versus Git-generated Wiki		Sprint Review and Demo: To schedule demo on April 15, 2026
+        - Create a document/template and compare
+Vector DB Configuration and Q&A	Girish (Anumeha)	Due Date: April 15, 2026
+        - Wiki exists and to generate Metrics (Check In, Check Out, so on)		Sprint Review and Demo: To schedule demo on April 15, 2026
+Agnostic Model Implementation (LiteLLM) 	Pallab and Himanshu (Claude Code)	Due Date: April 15, 2026
+        - Session Memory and Semantic Cache utilize to review steps	Girish (NeoRigal)	Sprint Review and Demo: To schedule demo on April 15, 2026
+        		
+        		Due Date: April 27, 2026
+        - In Orchestrator, usage of LiteLLM 	Pallab and Anumeha	Sprint Review and Demo: To schedule demo on April 27, 2026
+Fine Tuning Entire Solution to work across Model and generate Wiki Doc 	Anumeha and Himanshu	Due Date: April 26, 2026
+        - High Degree of Quality: End of April 2026)		To schedule demo on April 27, 2026
+Generate Wiki using Claude Agent	Himanshu and Pallab	Due Date: April 15, 2026
+		Sprint Review and Demo: To schedule demo on April 15, 2026
+Exploration/Adoption of Google Stitch for UI/UX Exploration/Adoption of Keycloak Feature	Mayank and Meenal 	Due Date: April 26, 2026
+		To schedule demo on April 27, 2026
+Implement NeoIP Demo Site Frontend with Keycloak Feature 	Mayank and Meenal 	Due Date: April 26, 2026
+		To schedule demo on April 27, 2026
+Demo PowerPoint Presentation	Anumeha	Due Date: April 15, 2026 
+		Due Date:  April 27, 2026
+Infra Hosting (Spike for KAgents AIOps)		
+Deploy NeoIP Orchestrator on Kubernetes Cluster	Girish and Charan	Due Date: April 27, 2026
+        - DevOps High Dependency
+Monitor the Kubernetes Cluster using the KAgent Instance	Girish and Charan	Due Date: April 27, 2026
+        - DevOps High Dependency
+
+
+April 2026 NeoIP Leave Tracker
+ 
+	Himanshu - On leave from April 20, 2026
+		○ Target Date: April 16, 2026 
+		○ Schedule one-hour connect with Pallab and Anumeha
+	Girish - On leave from April 22, 2026
+	Anumeha: To connect with Himanshu and Pallab to get queries answered on any open queries and prepare a checklist.
+
+To Do
+	
+	1. Unit Test Case: As per Mphasis Organization Standards, since Test Cases are not activated in GitLab and please make sure to maintain “Unit Test Case Documentation” religiously.
+	2. Keycloak Feature Exploration and Implementation 
+	3. Pallab: To review Anumeha’s Code Review and assess code quality (Anumeha and Meenal) : Check with Patrick / AIOps (April 20, 2026)
+		a. Unit Test for Developers - Template
+		b. Code Review - Created Jira Ticket under Pallab Subtasks
+	4. NeoRigal Onboarding Document 
+	5. Team to come to Office.
+
+
+
+
+
+
+
+
+
+#NeoIP Review, Demo, and Retrospective Draft#
+Meeting Title: NeoIP Sprint/Spike xx Demo, Review, and Retrospection; Sprint/Spike xx User Stories Planning 
+Agenda: 
+	1. Scheduling NeoIP Spike number Review and Retro to check on: 
+		○ What went well in this sprint?
+		○ What didn't go well (or what could be improved)?
+		○ What should we stop doing?
+		○ What should we start doing?
+		○ What should we continue doing?
+	2. Discuss on planning Monthly Demo for the combined Month 2026 Sprints (Spike Numbers). 
+	3. Discuss on Spike Number Planning and Assigning User Stories and Tasks to the team.
+	4. Discuss on Resource Planned Leaves for the next sprint (Spike number). 
+
+
+#Daily Jira Update Checklist (NeoIP Feature Enhancement – Spike 1.8)#
+Sprint: March 16, 2026 – March 31, 2026
+1. Sprint & Task Status
+	• Confirm work items under NeoIP Feature Enhancement – Spike 1.8
+	• Move all User Stories & Subtasks you have started from To Do → In Progress
+2. Work Logging
+	• Log your work only under the Subtasks (not under User Stories)
+	• Log hours every day
+	• Open NeoIP Spike 1.8 Jira Dashboard and verify logged hours
+	• Refresh the page to ensure updated hours reflect correctly
+3. Estimates
+	• Add Original Estimate (Hours/Weeks) for every: 
+		○ User Story
+      Subtask
+
+Jira Reports (Sprint/Spike Reports)		
+Velocity Report Velocity Reports		
+Sprint Report: NeoIP Sprint Report
+
+NeoIP Spike 1.8 Details
+Sprint Number	4790
+Filter Link	NeoIP Spike 1.8 Jira Filter 
+Dashboard Link	NeoIP-Spike1.8 - Jira Dashboard
+
+
+NeoIP Team Daily Reminder Template 
+
+Hello Team,
+
+Started NeoIP Feature Enhancement-Spike 2.0 (Sprint - April 16, 2026 - April 30, 2026). 
+
+Make sure to do the following daily:
+	1. Update Description and Acceptance Criteria under each user story and subtask assigned.
+	2. Move the assigned User Stories and Subtasks from To Do > In Progress - Done.
+	3. Log in your work hours under respective subtasks only daily (not under user stories).
+	4. See NeoIP Spike 2.0 Jira Dashboard to verify your logged hours.
+	Note: Refresh after logging work hours to see the correct work hours logged in.
+	5. Move all your assigned working User Stories and Subtasks To Do → In Progress → Done (Use Transition to Done Option)
+	6. Make sure to verify and update your NeoIP Leave Tracker for the month of April 2026.
+
+Thank you in advance for keeping everything up to date! ✅ Or Thanks for keeping the sprint hygiene healthy! 
+
+Don't hesitate to ask if you have any questions while working or updating the Jira stories and Subtasks.
+ 
+Thanks
+~Naren
+
+
+Sprint Retro:
+	1. Acknowledge Meeting Requests
+	2. Email, discuss and then apply leave (unless very emergent/ad-hoc leaves)
+	3. Scrum Ceremonies - Update Jira daily
+
+
+https://www.atlassian.com/agile/product-management/product-development
+
+
+
